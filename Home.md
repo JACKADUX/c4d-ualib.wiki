@@ -8,7 +8,7 @@ This is a UI created using ualib in my own project.
 ![image](https://user-images.githubusercontent.com/87265559/235361694-ec22fa42-29e1-4bfb-9063-3f5b754866d5.png)
 
 
-# main objects and their relationships
+# main objects
 ![Pasted image 20230320182948](https://user-images.githubusercontent.com/87265559/235360511-301175ed-060b-47e3-964f-10d2a58f1bb4.png)
 
 # examples 
