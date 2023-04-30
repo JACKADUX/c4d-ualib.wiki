@@ -3,7 +3,7 @@
 ## AdvanceUserArea
 #AdvanceUserArea
 首先需要初始化 AdvanceUserArea类 。
-`python
+```python
 
 """ 
 推荐插件看 "..\test\test_jack_000_basic creat.py"里面列举了所有基础Item的添加
@@ -49,7 +49,7 @@ class G4D_Test_MainDlg(c4d.gui.GeDialog):
 if __name__ == '__main__':
     dialog = G4D_Test_MainDlg()
     dialog.Open(c4d.DLG_TYPE_ASYNC, pluginid=0, xpos=-2, ypos=-2, defaultw=800, defaulth=800, subid=0)
-`
+```
 
 运行脚本我们就应该可以看到屏幕窗口中出现了一个矩形框，并且我们可以拖动它。
 所有其他对象的添加都是类似的形式。
